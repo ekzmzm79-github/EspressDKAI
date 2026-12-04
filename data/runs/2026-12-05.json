@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-05",
+  "started_at": "2026-12-05T08:06:06+09:00",
+  "status": "published",
+  "sections": {
+    "llm": {
+      "candidates": 21,
+      "passed": 5,
+      "verification_edits": 13,
+      "skipped": [
+        {
+          "event_key": "Codex에서 GPT-5.6 Sol·Terra 제거(12/23부터 기존 스레드 자동 전환)",
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "reason": "권장 최대치(5) 안에서 우선순위 밀림"
+        },
+        {
+          "event_key": "Codex CLI 0.173.0·0.174.0(--cloud 등)",
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "reason": "정기 릴리스로 중요도 낮음"
+        },
+        {
+          "event_key": "Claude Platform Terraform 프로바이더 베타",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "reason": "권장 최대치 안에서 우선순위 밀림, Bedrock 항목 상세에 일부 언급"
+        },
+        {
+          "event_key": "Claude Enterprise Inference hooks 파일 검사 베타",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "reason": "Enterprise 관리 기능으로 중요도 낮음"
+        },
+        {
+          "event_key": "Google 11월 AI 소식 모음",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "reason": "월간 모음 글로 새 발표 아님"
+        },
+        {
+          "event_key": "Gemini 연말 트렌드·프롬프트 글",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "reason": "활용 팁 글"
+        },
+        {
+          "event_key": "Google Antigravity 리드 인터뷰(에이전트와 소프트웨어 공학)",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "reason": "의견·인터뷰 글"
+        },
+        {
+          "event_key": "DeepMind CellGemma 세포 반응 예측",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "reason": "과학 연구 글로 우선순위 낮음"
+        },
+        {
+          "event_key": "DeepMind Antigravity Scientific Literature 커스터마이징",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "reason": "과학 연구용 기능으로 우선순위 낮음"
+        },
+        {
+          "event_key": "OpenAI 캘리포니아 공공기관 ChatGPT Enterprise 할인",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "reason": "특정 고객군 계약으로 우선순위 낮음"
+        },
+        {
+          "event_key": "OpenAI·Salesforce 제휴 확대(ChatGPT·dots에 Salesforce 워크플로)",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "reason": "제휴 발표로 우선순위 낮음"
+        },
+        {
+          "event_key": "OpenAI·AWS re:Invent 제휴 확대",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "reason": "제휴 발표"
+        },
+        {
+          "event_key": "포스트 양자 암호 전환 공동 성명(OpenAI·Anthropic·Google 등)",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "reason": "정책 성명으로 제품 변경 아님"
+        },
+        {
+          "event_key": "OpenAI 정렬 측정 방법·AI 안전 기준 제안·프런티어 수요 연구 글",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "reason": "연구·의견 글"
+        },
+        {
+          "event_key": "OpenAI 고객 사례(Intuit NightFalcon, Pillsbury, Leave a Nest, GoDaddy, Momentic, Netomi, Smart Biz iT)",
+          "url": "https://openai.com/news/",
+          "reason": "고객 사례로 올리지 않는 유형"
+        },
+        {
+          "event_key": "Anthropic GSA 제휴 확대(정부 40% 할인)",
+          "url": "https://www.anthropic.com/news",
+          "reason": "뉴스 목록에서 발행일 확인 불가"
+        }
+      ]
+    },
+    "hiring": {
+      "candidates": 6,
+      "passed": 2,
+      "verification_edits": 5,
+      "skipped": [
+        {
+          "event_key": "진학사 캐치 12월 교육생 모집 모음(넥스트러너스·NHN클라우드·한화로보틱스 등)",
+          "url": "https://www.newstap.co.kr/news/articleView.html?idxno=338987",
+          "reason": "여러 국비 과정 모음 기사, 개별 공식 페이지 미확인으로 보류"
+        },
+        {
+          "event_key": "헥토 Wallet Service Challenge(12/21)",
+          "url": "https://discuss.pytorch.kr/t/11-ai/12441.md",
+          "reason": "최근 7일 기사 아님, 마감일 원문 미확인"
+        },
+        {
+          "event_key": "서울시 청년취업사관학교 AI⁺ Academy(~12/6)",
+          "url": "https://cse.snu.ac.kr/en/community/notice/25833",
+          "reason": "지난 실행에서 확인 불가로 스킵, 최근 7일 기사 아님"
+        },
+        {
+          "event_key": "소프트뱅크 채용연계 해커톤 2026",
+          "url": "https://linkareer.com/activity/340301",
+          "reason": "이미 종료(본선 11월)"
+        }
+      ]
+    }
+  },
+  "note": "OpenAI 기사 본문(dots)이 이번에는 403 없이 읽힘. Gemini 릴리스 노트·Anthropic 뉴스에 기간 안 새 제품 항목 없음(Anthropic GSA 제휴는 목록에 날짜가 없어 제외). KB IT's Your Life 8기 공식 지원 페이지 미확인(재게시 사이트만 검색됨), apply_url 비움."
+}

@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-05",
+  "headline": {
+    "item_id": "2026-12-05-01",
+    "text": "ChatGPT dots, Plus 요금제로 전 세계 확대… EEA·영국·스위스도 제공"
+  },
+  "items": [
+    {
+      "id": "2026-12-05-01",
+      "section": "llm",
+      "event_key": "ChatGPT dots Plus 전 세계 제공 및 EEA·영국·스위스 확대",
+      "title": "ChatGPT dots, Plus 전 세계로 확대… 유럽 지역도 추가",
+      "card": [
+        "능동형 개인 비서 dots를 이제 전 세계 ChatGPT Plus 사용자도 쓸 수 있다",
+        "EEA·영국·스위스에서도 제공되고, Enterprise에서는 기본으로 켜진다",
+        "미국 Plus·Pro 사용자는 승인을 거쳐 ChatGPT Wallet 결제도 맡길 수 있다"
+      ],
+      "detail": "OpenAI 발표(12월 2일 KST)에 따르면 이제 Plus를 비롯해 Pro, Business Standard, Business Premium 사용자라면 지역에 상관없이 dots를 쓸 수 있다. 9월 첫 공개 이후 dots를 구동하는 모델군을 늘려 속도와 안정성을 높였고, 지시 이행과 작업 방식 기억도 나아졌다고 한다. 사용자 승인을 받으면 dot이 클라우드 컴퓨터에서 1Password 금고나 ChatGPT 비밀번호 관리자에 저장된 로그인을 채울 수 있고, American Express·Chase·Mastercard·Visa와 함께 만든 ChatGPT Wallet으로 결제를 마칠 수 있다(Wallet은 미국 Plus·Pro 사용자 대상). 결제마다 사용자 승인이 필요하다. ChatGPT 앱에서 dot이 진행 중이거나 지켜보는 작업을 볼 수 있으며, Plus·Pro·Business 사용자에게는 탭 바에 기능을 고정하는 새 모바일 화면도 배포된다. 전용 이메일 주소는 곧 추가될 예정이다.",
+      "sources": [
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "published": "2026-12-02"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 3,
+        "note": "Wallet 미국 Plus·Pro 한정 명시, 직역 문장 2곳 재작성"
+      }
+    },
+    {
+      "id": "2026-12-05-02",
+      "section": "llm",
+      "event_key": "Gemini API 대화 중 시스템 지시·도구 변경(system_input) 프리뷰",
+      "title": "Gemini API, 대화 도중 시스템 지시·도구 변경 프리뷰",
+      "card": [
+        "Interactions API에서 대화 중간에 시스템 지시와 도구를 바꿀 수 있게 됐다",
+        "앞선 턴의 프롬프트 캐시는 그대로 유지돼 전체 대화를 다시 처리하지 않는다",
+        "모든 Gemini 4 모델에서 공개 프리뷰로 제공되며 별도 요금은 없다"
+      ],
+      "detail": "Google 블로그(12월 4일 KST)에 따르면 원하는 턴마다 user_input 바로 앞에 system_input 단계를 하나씩 넣어 지시문, 도구 변경 또는 둘 다를 보낼 수 있다. 이렇게 보낸 지시는 처음 정한 시스템 지시와 동급으로 취급돼 사용자 메시지에 앞서며, 보낸 뒤로는 세션이 끝날 때까지 효력이 있다. 지시가 서로 충돌하면 가장 최근 것을 따른다. 도구는 added_tools·removed_tools로 바꾸며, 현재는 함수 도구만 지원하고 MCP 서버 도구는 지원하지 않는다. system_input 토큰은 일반 입력 토큰 요금으로 과금된다. v1beta 엔드포인트에서 쓸 수 있고, Gemini Enterprise Agent Platform 지원은 곧 추가된다. Google은 함수 호출 권한 확인은 여전히 백엔드에서 하고, 신뢰할 수 없는 외부 내용이나 최종 사용자 입력은 system_input에 넣지 말라고 권고했다.",
+      "sources": [
+        {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "published": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 3,
+        "note": "턴별 선택 사항으로 정정, 직역 문장 재작성, 최종 사용자 입력 추가"
+      }
+    },
+    {
+      "id": "2026-12-05-03",
+      "section": "llm",
+      "event_key": "Claude Managed Agents Amazon Bedrock 베타 출시",
+      "title": "Claude Managed Agents, Amazon Bedrock에서 베타 출시",
+      "card": [
+        "Claude Managed Agents를 Amazon Bedrock에서 베타로 쓸 수 있게 됐다",
+        "운영과 사용량 청구는 AWS가 맡고, 접근 권한은 AWS IAM으로 관리한다"
+      ],
+      "detail": "Claude Platform 릴리스 노트(12월 1일)에 실린 내용이다. 12월 3일에는 Claude Platform 리소스를 코드로 관리하는 Terraform 프로바이더가 베타로 나왔는데, Bedrock의 Claude Managed Agents에서는 에이전트, 메모리 저장소, 메모리를 이 프로바이더로 관리할 수 있다. 자세한 사용법은 릴리스 노트가 가리키는 'Claude Managed Agents for Amazon Bedrock' 문서에 있다.",
+      "sources": [
+        {
+          "title": "Claude Platform release notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "pass",
+        "edits": 0
+      }
+    },
+    {
+      "id": "2026-12-05-04",
+      "section": "llm",
+      "event_key": "Claude Sonnet 4.5 API 종료 및 Opus 4.8 fast mode 제거",
+      "title": "Claude API, Sonnet 4.5 종료·Opus 4.8 fast mode 제거",
+      "card": [
+        "Claude API에서 Sonnet 4.5 모델이 종료돼 해당 요청은 오류를 반환한다",
+        "Opus 4.8의 fast mode도 제거됐다. 모델 자체는 계속 쓸 수 있다",
+        "Anthropic은 Sonnet 5.5, fast mode는 Opus 5.5로 옮기라고 권한다"
+      ],
+      "detail": "Claude Platform 릴리스 노트(11월 30일)에 따르면 claude-sonnet-4-5-20250929와 claude-sonnet-4-5가 Claude API에서 종료됐다. 다른 플랫폼의 일정은 모델 지원 중단 문서에서 확인하도록 안내했다. Opus 4.8 fast mode 요청(speed: \"fast\")도 오류로 처리되므로, 이 모델에 남으려면 speed 값을 지워야 한다. Claude Managed Agents에서 Opus 4.8에 fast를 설정한 에이전트도 이 모델을 계속 쓰려면 speed를 뺀 모델 객체로 업데이트해야 하며, 이때 새 에이전트 버전이 만들어진다. 같은 날 Enterprise Analytics API와 Compliance API에 새 프로젝트 경험(베타) 지원도 추가됐다.",
+      "sources": [
+        {
+          "title": "Claude Platform release notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published": "2026-11-30"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 2,
+        "note": "Managed Agents 업데이트 조건 명시, 직역 문장 재작성"
+      }
+    },
+    {
+      "id": "2026-12-05-05",
+      "section": "llm",
+      "event_key": "Google 검색 서비스 기록 생성형 AI 학습 제외 설정 추가",
+      "title": "Google, 검색 기록 유지하며 AI 학습만 끄는 설정 추가",
+      "card": [
+        "검색 서비스 기록은 켜 둔 채 생성형 AI 모델 학습 사용만 거부할 수 있게 된다",
+        "검색·지도·쇼핑 등 검색 서비스의 향후 활동이 대상이며, 수개월에 걸쳐 전 세계에 배포된다"
+      ],
+      "detail": "Google 블로그(12월 1일 KST)에 따르면 데이터 사용을 더 세밀하게 고를 수 있도록 검색 서비스 기록에 새 설정이 생긴다. 학습 사용을 거부하면 Google 검색, 지도, 쇼핑 등 검색 서비스에서의 향후 활동이 생성형 AI 모델 학습에 쓰이지 않으며, 기록 자체는 계속 남길 수 있다. 설정은 검색 서비스 기록 페이지에서 확인하고 바꿀 수 있다. 이미 쌓인 과거 활동에 적용되는지는 글에 나오지 않는다.",
+      "sources": [
+        {
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "published": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 2,
+        "note": "예시에 '등' 추가, 설정 방식 추정 표현 제거"
+      }
+    },
+    {
+      "id": "2026-12-05-06",
+      "section": "hiring",
+      "event_key": "크래프톤 AI 펠로우십 5기 모집(~12/27)",
+      "title": "크래프톤 AI 펠로우십 5기, 학부생 모집… 12월 27일 마감",
+      "card": [
+        "크래프톤이 학부생 대상 AI 연구 장학 프로그램 'AI 펠로우십' 5기를 모집한다",
+        "최종 선발자는 연구장학금 1천만 원과 별도 급여의 하계 연구 인턴십을 받는다",
+        "접수는 12월 27일 오전 11시 59분(KST)까지, 공식 홈페이지에서 받는다"
+      ],
+      "detail": "지디넷코리아(12월 2일)에 따르면 크래프톤은 2022년부터 이 장학 프로그램을 운영해 왔고, 국적·전공 제한은 없다. 전형은 서류, 온라인 시험, 오프라인 시험과 설명회, 대면 구술 면접 순이며 2·3차는 본사에서 치른다(기사에 따르면 해외 거주 증빙 시 온라인 응시 가능, 공식 FAQ는 개별 문의 뒤 조정한다고 안내). 최종 합격 발표는 2027년 2월 중순, 인턴십은 2027년 6~8월 본사에서 진행된다. 선발자는 크래프톤 연구진·교수진의 지도로 연구와 논문 작성을 하고 대규모 GPU 클러스터를 쓸 수 있다. 주요 ML 학회에 제1저자 또는 공동 제1저자 논문이 채택되면 참가 경비도 지원한다. 공식 페이지 기준 자격은 2027년 1학기 기준 학사 재학·수료·졸업예정자이며, 인턴십 기간에 석사 이상 재학생은 지원할 수 없다.",
+      "sources": [
+        {
+          "title": "크래프톤, AI 인재 양성 프로그램 'AI 펠로우십' 5기 모집",
+          "url": "https://zdnet.co.kr/view/?no=20261202172949",
+          "published": "2026-12-02"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 3,
+        "note": "복사 문장 재작성, 온라인 응시 조건 정정, 공동 제1저자 추가"
+      },
+      "hiring": {
+        "company": "크래프톤",
+        "type": "인재육성",
+        "targets": [
+          "신입"
+        ],
+        "eligibility": "2027년 1학기 기준 학사 재학·수료·졸업예정자, 2027년 6~8월 인턴십 참여 가능자",
+        "apply_start": "2026-12-02",
+        "deadline": "2026-12-27",
+        "benefit": "연구장학금 1,000만 원, 하계 연구 인턴십(급여 별도)",
+        "apply_url": "https://aifellowship.krafton.com/"
+      }
+    },
+    {
+      "id": "2026-12-05-07",
+      "section": "hiring",
+      "event_key": "KB국민은행 'KB IT's Your Life' 8기 모집(~12/20)",
+      "title": "KB국민은행 IT 인재 과정 8기, 150명 모집… 12월 20일 마감",
+      "card": [
+        "KB국민은행이 청년 IT 인재 양성 과정 'KB IT's Your Life' 8기 150명을 모집한다",
+        "6개월간 개발 교육에 AI 코드 어시스턴트·OpenAI API 활용 프로그래밍을 포함한다",
+        "대학 졸업자·졸업예정자 대상이며 접수는 12월 20일까지다"
+      ],
+      "detail": "폴리뉴스(12월 4일)에 따르면 이 과정은 KB국민은행 사회공헌사업의 진로 분야 프로그램으로 2022년부터 운영됐고 누적 참여자는 1,050명이다. 교육은 Java·Spring 애플리케이션 개발, SQL·데이터베이스 설계 등으로 구성되며, AI 금융생활 비서나 LLM 기반 맞춤형 금융상품 추천 서비스 같은 주제로 팀 프로젝트를 한다. 대면 수업이 어려운 지방 청년은 원격으로 들을 수 있다. 교육 기간 중 학습비가 달마다 지급되며, 일대일 취업 컨설팅, 현직자 멘토링, 해커톤 등을 운영한다. 기사에 정확한 마감 시각은 나오지 않으며, 공식 지원 페이지는 확인하지 못했다.",
+      "sources": [
+        {
+          "title": "KB국민은행, AI·디지털 금융 인재 육성…'KB IT's Your Life' 8기 모집",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750016",
+          "published": "2026-12-04"
+        },
+        {
+          "title": "KB국민은행, 청년 IT 인재 150명 모집… AI 실무교육·취업 지원 강화",
+          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=45958",
+          "published": "2026-12-04"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 2,
+        "note": "기사 문장과 같은 표현 2곳 재작성"
+      },
+      "hiring": {
+        "company": "KB국민은행",
+        "type": "인재육성",
+        "targets": [
+          "신입"
+        ],
+        "eligibility": "대학 졸업자 및 졸업예정자",
+        "deadline": "2026-12-20",
+        "benefit": "6개월 IT·AI 실무 교육, 월 자기주도학습비, 취업 컨설팅·멘토링"
+      }
+    }
+  ]
+}
