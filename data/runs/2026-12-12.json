@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-12",
+  "started_at": "2026-12-12T08:05:32+09:00",
+  "status": "published",
+  "sections": {
+    "llm": {
+      "candidates": 25,
+      "passed": 5,
+      "verification_edits": 11,
+      "skipped": [
+        {
+          "event_key": "Anthropic 8월 위험 보고서 정렬·AI R&D 위험 평가 갱신",
+          "url": "https://www.anthropic.com/news",
+          "reason": "위험 평가 문서 갱신으로 제품 변경 아님, 개별 글 주소 확인 실패(404)"
+        },
+        {
+          "event_key": "Claude Managed Agents 커스텀 도구 권한 정책(auto·always_ask)",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "reason": "비동기 도구 항목 상세에 함께 언급"
+        },
+        {
+          "event_key": "Claude Admin API 프로젝트 태그·IP 허용 목록·Connectors API·MIP 라벨 베타 등 Enterprise 관리 기능",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "reason": "Enterprise 관리 기능으로 중요도 낮음"
+        },
+        {
+          "event_key": "Claude Centralized Management 정식 전환, Security center 정식 전환",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "reason": "Enterprise 관리 기능으로 중요도 낮음"
+        },
+        {
+          "event_key": "Claude Managed Agents workload authorization grants 베타·self-hosted 에이전트 일시정지",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "reason": "권장 최대치(5) 안에서 우선순위 밀림"
+        },
+        {
+          "event_key": "Codex CLI 0.175.0~0.177.1",
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "reason": "정기 릴리스로 중요도 낮음"
+        },
+        {
+          "event_key": "Codex app 26.1204·26.1209, ChatGPT iOS 1.2026.336",
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "reason": "정기 앱 업데이트로 중요도 낮음"
+        },
+        {
+          "event_key": "Google Search Live 시각 응답 추가",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "reason": "권장 최대치(5) 안에서 우선순위 밀림"
+        },
+        {
+          "event_key": "Google Playground 30여 개국·40여 개 언어 확대",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "reason": "권장 최대치(5) 안에서 우선순위 밀림"
+        },
+        {
+          "event_key": "Google·Kaggle AI Evaluation Intensive 과정 등록",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "reason": "교육 과정 예고로 올리지 않는 유형"
+        },
+        {
+          "event_key": "Google Analytics Ask Advisor 연말 회고",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "reason": "활용 안내 글"
+        },
+        {
+          "event_key": "Google Policy Compass(남아공 정책 연구 보조)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "reason": "공동 설계 연구 소개로 출시 아님"
+        },
+        {
+          "event_key": "Google·미국 농업인연맹 협력",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+          "reason": "제휴·지원 발표"
+        },
+        {
+          "event_key": "DeepMind CANOS 전력망 혼잡 완화·AlphaFold Kinome·실환경 음성 전사 연구",
+          "url": "https://deepmind.google/blog/",
+          "reason": "연구 글로 우선순위 낮음"
+        },
+        {
+          "event_key": "OpenAI·Moonshot ChatGPT 폭력 위험 조기 개입(경고·계정 일시 정지)",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "reason": "권장 최대치(5) 안에서 우선순위 밀림"
+        },
+        {
+          "event_key": "OpenAI 호주 사용자 개인정보 추가 안내",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "reason": "지역 한정 안내 문서로 중요도 낮음"
+        },
+        {
+          "event_key": "OpenAI 고객 사례(Mozilla GPT-6 Cyber, Perplexity, Mazda, Millennium)",
+          "url": "https://openai.com/news/",
+          "reason": "고객 사례로 올리지 않는 유형"
+        },
+        {
+          "event_key": "OpenAI AI 물·전력 사용량 추정, 취약점 대응, CryoAnalysisBench, 인권 옹호자 자료 글",
+          "url": "https://openai.com/news/",
+          "reason": "연구·의견 글"
+        },
+        {
+          "event_key": "OpenAI 샌프란시스코 주택 기금 1억 달러 대출",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "reason": "투자·사회공헌 발표"
+        },
+        {
+          "event_key": "OpenAI·Anthropic 암호 기술 공동 성명(12/5)",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "reason": "정책 성명으로 제품 변경 아님, 지난 실행의 같은 성명 스킵과 같은 사안"
+        }
+      ]
+    },
+    "hiring": {
+      "candidates": 7,
+      "passed": 0,
+      "verification_edits": 0,
+      "skipped": [
+        {
+          "event_key": "진학사 캐치 12월 교육생 모집 모음 재보도(잡포스트 12/11)",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243038",
+          "reason": "지난 실행에서 보류한 같은 모음 기사, 개별 공식 페이지 미확인"
+        },
+        {
+          "event_key": "NHN클라우드 GPU 가속 MLOps 스쿨 2기",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=243038",
+          "reason": "마감일이 기사(18일)와 모집 게시물(12/28~29)마다 달라 확인 불가, 공식 페이지 미확인"
+        },
+        {
+          "event_key": "서울대 산학협력단 빅데이터 핀테크 AI 고급 전문가 과정(~12/16)",
+          "url": "https://gosiweek.com/article/1065567134217403",
+          "reason": "첫 보도가 12/4로 기간 밖, 공식 페이지 미확인"
+        },
+        {
+          "event_key": "그렙 프로그래머스 AI 역량평가 16곳 도입",
+          "url": "https://www.startupn.kr/news/articleView.html?idxno=60144",
+          "reason": "발행일 확인 불가, 모집 공고 아닌 업체 실적 기사"
+        },
+        {
+          "event_key": "LangChain Personal Agent Hackathon 2026(~12/22)",
+          "url": "https://www.theteams.kr/activities/page/369171/lc",
+          "reason": "재게시 사이트만 확인, 기사·주최 공식 페이지 미확인"
+        },
+        {
+          "event_key": "데이콘 월간 해커톤 HUMAN IN THE LOOP(~2027-01-04)",
+          "url": "https://dacon.io/",
+          "reason": "검색 요약만 있고 최근 7일 기사·공식 페이지 미확인"
+        },
+        {
+          "event_key": "FLIP 48 충주 해커톤·HACK:ON AI 게임 해커톤 등 12월 마감 공모",
+          "url": "https://github.com/ysl-bots/Contest-Subscribe-IT/issues/8",
+          "reason": "취합 페이지 읽기 실패(403), 사이트마다 마감일 상이"
+        }
+      ]
+    }
+  },
+  "note": "Gemini 릴리스 노트에 기간 안 항목 없음. OpenAI 기사 페이지(GPT-6.3 Astra)가 이번에는 403 없이 열림(알려진 문제 항목 재확인 필요). Anthropic 뉴스의 위험 보고서 갱신 글 주소 추정 실패(404). GitHub 이슈 페이지는 403. 채용 섹션은 최근 7일 기사와 공식 페이지를 함께 확인한 후보가 없어 0건."
+}

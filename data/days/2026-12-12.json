@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-12",
+  "headline": {
+    "item_id": "2026-12-12-01",
+    "text": "OpenAI, 새 플래그십 GPT-6.3 Astra 공개… 오디오·영상 직접 이해와 지속 모드 추가"
+  },
+  "items": [
+    {
+      "id": "2026-12-12-01",
+      "section": "llm",
+      "event_key": "OpenAI GPT-6.3 Astra 출시",
+      "title": "OpenAI GPT-6.3 Astra 출시… 소리·영상 직접 처리",
+      "card": [
+        "OpenAI가 새 플래그십 모델 GPT-6.3 Astra를 ChatGPT·Codex·API에 내놓았다",
+        "Astra 계열 처음으로 오디오와 영상을 도구 없이 직접 이해한다",
+        "API 가격은 6.2와 같고, Plus·Pro·Business 사용량은 3배로 늘었다"
+      ],
+      "detail": "OpenAI 발표(12월 12일 KST)에 따르면 GPT-6.3 Astra는 ChatGPT와 Codex에서 Plus·Pro·Business·Edu·Enterprise 사용자에게 순차 배포되고, API에서는 gpt-6.3-astra로 제공된다. API 가격은 100만 토큰당 입력 8달러, 캐시 입력 0.40달러, 출력 40달러로 GPT-6.2 Astra와 같으며, 표준·fast 모드의 제공 속도는 25% 빨라졌다. 음성과 영상은 별도 변환 도구를 거치지 않고 모델이 바로 분석해, 화자의 어조 같은 정보도 놓치지 않는다고 한다. Codex와 Responses API에는 요청 하나를 길게는 하루 이상 붙들고 작업하는 지속(persistent) 모드가 추가됐다. 회사는 Terminal-Bench 4.1에서 Gemini 4 Neon과 Claude Fable 5.2보다 높은 점수를 냈다고 밝혔다. 대비 프레임워크 기준으로는 사이버보안 Critical, 생물·화학·AI 자기개선 High로 GPT-6.2 Astra와 같은 등급이다.",
+      "sources": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "published": "2026-12-12"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 2,
+        "note": "직역에 가까운 문장 2곳 재작성"
+      }
+    },
+    {
+      "id": "2026-12-12-02",
+      "section": "llm",
+      "event_key": "Google 이미지 모델 Nano Banana 3 출시",
+      "title": "Google Nano Banana 3 출시… 개체 분리·레이어 편집",
+      "card": [
+        "Google이 새 이미지 모델 Nano Banana 3를 Gemini 앱·API 등에 내놓았다",
+        "이미지 속 개체를 골라 따로 고치거나 레이어로 나누고 배경을 투명하게 만든다",
+        "기본 1K·2K 출력에 4K·8K 업스케일을 지원하고 Google 검색에서도 쓸 수 있다"
+      ],
+      "detail": "Google 발표(12월 8일 KST)에 따르면 Nano Banana 3의 핵심은 이미지 안의 개체를 하나씩 구분하는 능력이다. 이를 바탕으로 원하는 개체만 골라 편집하거나, 한 장의 이미지를 여러 레이어로 나눠 따로 다룰 수 있고, 투명 배경 출력도 지원한다. API와 Google Flow에서는 SVG로 뽑아 문구를 계속 고칠 수 있다. 편집을 여러 번 이어가도 장면과 인물·제품이 일관되게 유지되도록 개선됐다고 한다. Gemini 앱, Google AI Studio·Gemini API, Gemini for business, Google Flow에서 제공되고 Adobe·Figma에도 들어가며, 제품마다 제공 기능은 다르다. Google 검색에서도 같은 날 이 모델로 이미지를 만들고 고칠 수 있게 됐다.",
+      "sources": [
+        {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "published": "2026-12-08"
+        },
+        {
+          "title": "Create and edit images in Search with Nano Banana 3",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "published": "2026-12-09"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 2,
+        "note": "검색 제공 시점 '다음 날'→'같은 날', 원문 기능 목록 순서 직역 재구성"
+      }
+    },
+    {
+      "id": "2026-12-12-03",
+      "section": "llm",
+      "event_key": "Claude Messages API 비동기 도구(async tools) 출시 및 Managed Agents 베타",
+      "title": "Claude API에 비동기 도구… 느린 도구 기다리지 않는다",
+      "card": [
+        "Messages API에서 오래 걸리는 도구 호출에 진행 중 상태로 먼저 답할 수 있다",
+        "Claude는 그동안 다른 일을 하고, 결과는 준비되면 보낸다",
+        "Claude Managed Agents에도 같은 기능이 베타로 들어갔다"
+      ],
+      "detail": "Claude Platform 릴리스 노트(12월 9일)에 따르면 애플리케이션은 느린 도구의 결과를 나중에 보내기로 하고, 우선 status 값이 running인 tool_result를 돌려줄 수 있다. 기다릴 일만 남으면 Claude는 새로 선언한 wait 도구를 불러 결과를 기다린다. 지원 모델은 Models API의 capabilities.async_tools.supported로 확인하며, 최신 SDK가 필요하다. Claude Managed Agents에서는 세션 생성 때 async_tools를 켜면 도구가 도는 동안에도 에이전트가 메시지에 답한다. 같은 날 Managed Agents의 커스텀 도구에 auto·always_ask 권한 정책도 추가됐다.",
+      "sources": [
+        {
+          "title": "Claude Platform release notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "published": "2026-12-09"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 2,
+        "note": "따옴표 2곳 제거, 원문 단락 순서 추종 재구성"
+      }
+    },
+    {
+      "id": "2026-12-12-04",
+      "section": "llm",
+      "event_key": "Google AI Ultra 요금제로 외부 코딩 에이전트에서 Gemini 4 사용 시범 운영",
+      "title": "Google AI Ultra, 외부 코딩 에이전트에서 Gemini 4 시범 제공",
+      "card": [
+        "Google AI Ultra 구독자가 Amp·OpenCode·Pi 등 외부 코딩 에이전트에서 Gemini 4를 쓸 수 있다",
+        "Antigravity 한도와 별개인 월 사용량이 따로 주어진다",
+        "개인 계정 대상 시범 운영으로 2027년 1월 9일까지 진행된다"
+      ],
+      "detail": "Google 발표(12월 10일 KST)에 따르면 시범 대상 앱은 Amp, Vercel의 fx, Hermes Agent, omp, OpenClaw, OpenCode, Pi다. 앱의 모델 제공자 설정에서 Google AI Ultra 요금제를 고르고 개인 Google 계정을 연결하면 Gemini 4 Neon·Carbon·Hydrogen과 Gemini 3.5 Flash-Lite를 쓸 수 있다. Google 쪽 추가 요금은 없고, 이 사용량은 Antigravity·Gemini 앱·AI Studio 한도에 영향을 주지 않는다. 월 사용량을 다 쓰면 Gemini API 키를 연결해 이어 쓸 수 있다. 연결은 추론 권한만 주며 Gmail·Drive 등에는 접근하지 않는다. 가족 그룹 구성원, Pro·Plus 요금제, Workspace·교육·비즈니스 계정은 시범 기간에 제외되며, 제3자 앱에서 Antigravity 로그인이나 비공식 플러그인을 쓰는 것은 여전히 약관 위반이다.",
+      "sources": [
+        {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "published": "2026-12-10"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 1,
+        "note": "약관 위반 범위를 원문대로 수정"
+      }
+    },
+    {
+      "id": "2026-12-12-05",
+      "section": "llm",
+      "event_key": "SynthID Detector C2PA 확인 추가 및 Verify AI API 정식 출시",
+      "title": "SynthID Detector, C2PA 확인 추가… Verify AI API 정식 출시",
+      "card": [
+        "SynthID Detector가 업로드한 이미지·영상·오디오의 C2PA 콘텐츠 자격 증명도 확인한다",
+        "Google과 OpenAI·NVIDIA·Kakao·Apple 등 파트너의 SynthID 워터마크와 함께 본다",
+        "Google Cloud는 이미지용 Verify AI API를 정식 출시했다"
+      ],
+      "detail": "Google 발표(12월 11일 KST)에 따르면 이용자는 이제 SynthID Detector 한 곳에서 콘텐츠의 C2PA 자격 증명과 SynthID 워터마크를 함께 확인할 수 있다. 워터마크는 Google과 OpenAI·NVIDIA·Kakao·Apple 등 파트너의 것을 읽으며, HeyGen이 새 파트너로 합류했다. Google Cloud의 Verify AI API는 이미지 대상으로 정식 제공에 들어갔고, C2PA 확인과 AI 이미지 탐지를 API 하나로 처리한다.",
+      "sources": [
+        {
+          "title": "New updates to SynthID Detector",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "published": "2026-12-11"
+        }
+      ],
+      "verification": {
+        "status": "fixed",
+        "edits": 4,
+        "note": "파트너 예시 표기, Google 워터마크 추가, 메타 문장 삭제, 직역 재구성"
+      }
+    }
+  ]
+}
